@@ -34,3 +34,4 @@ A Wordle clone built from scratch with plain HTML, CSS and JavaScript. Guess the
 -logic behing colouring absent and present letters
 
 
+(I used AI FOR Generating the WORDS and guessed WORDS List. And some Assistance in Debuging the Wordle.js)

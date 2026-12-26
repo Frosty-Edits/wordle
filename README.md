@@ -10,6 +10,7 @@ A Wordle clone built from scratch with plain HTML, CSS and JavaScript. Guess the
 <img width="484" height="738" alt="wordledone" src="https://github.com/user-attachments/assets/f8a29df4-019f-479f-9d95-ec3c05549714" />
 
 
+Play: https://frosty-edits.github.io/wordle/
 #Colour	Meaning
 🟩 Green	  The letter is in the word and in the right spot
 
